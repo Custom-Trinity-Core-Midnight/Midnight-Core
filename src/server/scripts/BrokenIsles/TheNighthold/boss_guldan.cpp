@@ -50,7 +50,7 @@ enum GuldanNpcIds
     NPC_DEMONIC_ESSENCE          = 107508,
     NPC_NIGHT_SPHERE             = 108759,
     NPC_PART_OF_AZZINOTH         = 107509,
-    NPC_SHADOW_DEMON             = 111047,   // npc_shadow_demon
+    NPC_SHADOW_DEMON             = 111047,   // npc_guldan_shadow_demon
     NPC_AZAGRIM                  = 104531,
     NPC_BELTERIS                 = 105371,
     NPC_DALVENGIR                = 105392,
@@ -1853,10 +1853,10 @@ public:
 };
 
 // 111047
-class npc_shadow_demon : public CreatureScript
+class npc_guldan_shadow_demon : public CreatureScript
 {
 public:
-    npc_shadow_demon() : CreatureScript("npc_shadow_demon") {}
+    npc_guldan_shadow_demon() : CreatureScript("npc_guldan_shadow_demon") {}
     
     enum SpellsAdd
     {
@@ -1864,9 +1864,9 @@ public:
         SPELL_ABSORB = 206779
     };
 
-    struct npc_shadow_demonAI : public ScriptedAI
+    struct npc_guldan_shadow_demonAI : public ScriptedAI
     {
-        npc_shadow_demonAI(Creature* creature) : ScriptedAI(creature) {}
+        npc_guldan_shadow_demonAI(Creature* creature) : ScriptedAI(creature) {}
 
         uint32 timer_for_check = 1000;
 
@@ -1903,7 +1903,7 @@ public:
 
     CreatureAI* GetAI(Creature* creature) const
     {
-        return new npc_shadow_demonAI(creature);
+        return new npc_guldan_shadow_demonAI(creature);
     }
 };
 
@@ -2843,7 +2843,7 @@ void AddSC_boss_guldan()
 {
     new boss_guldan();
     new npc_demon_within();
-    new npc_shadow_demon();
+    new npc_guldan_shadow_demon();
     new npc_guldan_shadow_soul();
     new npc_guldan_adds();
     new npc_guldan_eye();

@@ -696,46 +696,6 @@ struct npc_sinister_reflection : public ScriptedAI
     }
 };
 
-//326707
-class spell_cleansing_pain : public SpellScript
-{
-    PrepareSpellScript(spell_cleansing_pain);
-
-    void HandleOnHit()
-    {
-        if (Aura* burdenSin = GetHitUnit()->GetAura(SPELL_BURDEN_OF_SIN_PERIODIC_DUMMY))
-            if (burdenSin->GetStackAmount() > 1)
-                burdenSin->SetStackAmount(burdenSin->GetStackAmount() - 1);
-
-        GetHitUnit()->SummonCreature(NPC_ECHO_OF_SIN, GetHitUnit()->GetRandomNearPosition(10.0f));
-
-        if (GetCaster()->GetMap()->IsMythic())
-            GetCaster()->CastSpell(GetHitUnit(), SPELL_COLLECTIVE_TRAUMA_DAMAGE, true);
-    }
-
-    void Register() override
-    {
-        OnHit += SpellHitFn(spell_cleansing_pain::HandleOnHit);
-    }
-};
-
-//329181
-class spell_wracking_pain : public SpellScript
-{
-    PrepareSpellScript(spell_wracking_pain);
-
-    void FilterTargets(std::list<WorldObject*>& targets)
-    {
-        if (!GetHitUnit()->IsPlayer())
-            targets.remove(GetHitUnit());
-    }
-
-    void Register() override
-    {
-        OnObjectAreaTargetSelect += SpellObjectAreaTargetSelectFn(spell_wracking_pain::FilterTargets, EFFECT_0, SPELL_EFFECT_SCHOOL_DAMAGE);
-    }
-};
-
 //167999
 struct npc_echo_of_sin : public ScriptedAI
 {
@@ -891,8 +851,6 @@ void AddSC_boss_sire_denathrius()
     RegisterCreatureAI(npc_crimson_cabalist);
     RegisterCreatureAI(npc_sinister_reflection);
     RegisterCreatureAI(npc_echo_of_sin);
-    RegisterSpellScript(spell_cleansing_pain);
-    RegisterSpellScript(spell_wracking_pain);
     RegisterAreaTriggerAI(at_rancor);
     RegisterCreatureAI(npc_nightcloak);
     RegisterSpellScript(aura_nathrian_hymn);
