@@ -95,16 +95,17 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 9 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (40832,40847,41919,42501,42502,42503,42539,42568,44041);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(40832,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(40847,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(41919,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(42501,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(42502,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(42503,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(42539,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(42568,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(44041,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(40832,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(40847,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(41919,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(42501,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(42502,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(42503,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(42539,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(42568,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(44041,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 148 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (37448,37494,37666,37689,40832,40839,40840,40847,40849,40950,40997,41919,41920,41921,41924,42139,42140,42501,42502,42503,42504,42539,42627,42678,42680,42684,42730,43013,43014,43015,43249,43251,43252,43253,43468,43469,43470,43479,43485,43508,43829,43841,43852,43958,44034,44041,44116,44117,44155,44178,44375,44758,45073,45571,45573,45576,45628,45629,45835,46089,46178,46323,46324);

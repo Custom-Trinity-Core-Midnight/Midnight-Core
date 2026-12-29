@@ -13,8 +13,9 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 1 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (67564);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(67564,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(67564,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 8 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (67100,67137,67295,69946,69979);

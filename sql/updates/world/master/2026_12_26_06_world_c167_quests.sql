@@ -143,15 +143,16 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 8 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (60267,61099,62967,63712,63867,64821,65331,65771);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(60267,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(61099,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(62967,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(63712,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(63867,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(64821,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65331,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65771,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(60267,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(61099,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(62967,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(63712,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(63867,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(64821,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65331,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65771,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 323 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (60129,60136,60148,60149,60150,60151,60152,60154,60156,60267,60268,60269,60271,60272,60287,60289,61099,61355,61558,61559,61730,62569,62882,63576,63578,63638,63660,63661,63662,63663,63665,63703,63704,63705,63706,63709,63711,63712,63713,63714,63717,63722,63725,63726,63727,63754,63764,63810,63811,63831,63844,63845,63849,63855,63856,63857,63867,63895,63896,63901,63902,63904,63949,63994,64007,64014,64218,64219,64223,64224,64225,64226,64227,64228,64230,64555,64556,64796,64814,64815,64817,64820,64821,64822,64823,64824,64825,64830,64831,64832,64834,64835,64836,64838,64839,64840,64841,64842,64843,64844,64942,64944,64945,64947,64949,64950,64951,64952,64953,64957,64958,65149,65271,65305,65331,65335,65456,65768,65771,65772);

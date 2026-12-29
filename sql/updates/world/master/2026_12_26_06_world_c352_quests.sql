@@ -24,10 +24,11 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 3 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (86848,88719,91281);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(86848,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NULL,NULL,'quest_lights_arsenal'),
-(88719,0,0,0,91281,0,0,0,0,0,0,0,0,0,0,0,0,0,NULL,NULL,''),
-(91281,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,NULL,NULL,'SmartQuest');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(86848,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,'quest_lights_arsenal'),
+(88719,0,0,0,91281,0,0,0,0,0,0,0,0,0,0,0,0,0,''),
+(91281,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,'SmartQuest');
 
 -- quest_objectives: 85 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (86770,86780,86805,86806,86807,86811,86834,86848,86849,86850,86852,88719,89012,89271,91274,91281);

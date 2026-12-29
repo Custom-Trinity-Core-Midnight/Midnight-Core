@@ -411,24 +411,6 @@ INSERT INTO `playercreateinfo_action` (`race`, `class`, `button`, `action`, `typ
 
 -- playercreateinfo_item (стартовые предметы новых рас): 0 строк (в world DB нет записей)
 
--- allied_race_start_override (новые расы): 4 строк
-DELETE FROM `allied_race_start_override` WHERE `race` IN (84,85,86,91);
-INSERT INTO `allied_race_start_override` (`race`, `enabled`, `map`, `position_x`, `position_y`, `position_z`, `orientation`) VALUES
-(84,1,2175,-10.7,-7.1,8.7,1.56321),
-(85,1,2175,11.1,-0.4,5.2,3.14843),
-(86,1,2175,11.1,-0.4,5.2,3.14843),
-(91,1,2175,-10.7,-7.1,8.7,1.56321);
-
--- allied_race_intro_quests (новые расы): 6 строк
-DELETE FROM `allied_race_intro_quests` WHERE `race` IN (84,85,86,91);
-INSERT INTO `allied_race_intro_quests` (`race`, `quest`) VALUES
-(84,79200),
-(85,79200),
-(86,90957),
-(86,90958),
-(91,90957),
-(91,90958);
-
 -- player_racestats (новые расы): 4 строк
 DELETE FROM `player_racestats` WHERE `race` IN (84,85,86,91);
 INSERT INTO `player_racestats` (`race`, `str`, `agi`, `sta`, `inte`, `spi`) VALUES

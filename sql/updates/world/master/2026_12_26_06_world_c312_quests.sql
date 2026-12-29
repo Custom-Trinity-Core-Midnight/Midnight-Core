@@ -171,9 +171,10 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 2 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (79009,81654);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(79009,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(81654,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(79009,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(81654,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 462 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (78226,78228,78231,78232,78233,78234,78236,78237,78244,78248,78249,78250,78251,78254,78255,78256,78348,78350,78352,78353,78354,78383,78384,78392,78393,78457,78459,78460,78461,78462,78463,78464,78468,78529,78530,78531,78532,78533,78534,78535,78536,78538,78539,78541,78542,78543,78544,78545,78546,78555,78557,78613,78614,78615,78620,78621,78624,78626,78627,78628,78629,78630,78631,78634,78635,78636,78637,78638,78639,78640,78641,78642,78658,78659,78665,78666,78667,78669,78670,78671,78672,78685,78696,78697,78700,78701,78703,78704,78705,78717,78718,78719,78721,78722,78741,78742,78760,78761,78837,78838,78839,78929,78932,78934,78936,78937,78939,78951,78952,78954,79009,79010,79011,79012,79013,79014,79015,79016,79017,79018,79019,79020,79021,79089,79105,79106,79139,79175,79205,79267,79297,79553,79625,79701,79721,79999,80022,80049,80079,80321,80399,81654,81689,81690,82836,83543,84022);

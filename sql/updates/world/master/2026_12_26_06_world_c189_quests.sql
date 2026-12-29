@@ -55,13 +55,14 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 6 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (66029,66030,66039,66087,66163,72519);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(66029,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66030,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66039,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66087,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66163,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(72519,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(66029,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66030,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66039,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66087,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66163,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(72519,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 121 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (65935,65938,65947,65948,65962,66028,66029,66030,66031,66033,66035,66036,66038,66039,66040,66080,66081,66082,66083,66084,66085,66087,66159,66163,66166,66167,66169,66221,66244,66245,66246,66247,66248,66249,66250,66251,66320,66646,66660,66704,70040,70136,70371,70373,72519);

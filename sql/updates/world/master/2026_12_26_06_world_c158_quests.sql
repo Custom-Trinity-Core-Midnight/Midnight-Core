@@ -109,11 +109,12 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 4 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (64706,64821,65331,65771);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(64706,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(64821,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65331,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65771,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(64706,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(64821,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65331,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65771,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 323 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (64218,64219,64223,64224,64225,64226,64227,64228,64230,64706,64718,64720,64722,64723,64725,64726,64727,64728,64729,64730,64731,64733,64796,64798,64799,64800,64802,64803,64804,64805,64807,64808,64810,64811,64812,64813,64814,64815,64817,64820,64821,64822,64823,64824,64825,64830,64831,64832,64834,64835,64836,64838,64839,64840,64841,64842,64843,64844,64875,64876,64878,64888,64889,64935,64936,64937,64942,64944,64945,64947,64949,64950,64951,64952,64953,64957,64958,64962,65149,65237,65238,65245,65271,65305,65328,65331,65335,65456,65768,65771,65772,66042);

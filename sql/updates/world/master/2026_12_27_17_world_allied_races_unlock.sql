@@ -20,41 +20,6 @@ INSERT INTO `race_unlock_requirement` (`raceID`, `expansion`, `achievementId`) V
 (86,11,61506),
 (91,11,61506);
 
--- allied_race_start_override: 13 строк
-DELETE FROM `allied_race_start_override` WHERE `race` IN (27,28,29,30,31,32,34,35,36,37,84,85,86,91);
-INSERT INTO `allied_race_start_override` (`race`, `enabled`, `map`, `position_x`, `position_y`, `position_z`, `orientation`) VALUES
-(27,1,2175,-10.7,-7.1,8.7,1.56321),
-(28,1,2175,-10.7,-7.1,8.7,1.56321),
-(29,1,2175,11.1,-0.4,5.2,3.14843),
-(30,1,2175,11.1,-0.4,5.2,3.14843),
-(31,1,2175,-10.7,-7.1,8.7,1.56321),
-(34,1,2175,11.1,-0.4,5.2,3.14843),
-(35,1,2175,-10.7,-7.1,8.7,1.56321),
-(36,1,2175,-10.7,-7.1,8.7,1.56321),
-(37,1,2175,11.1,-0.4,5.2,3.14843),
-(84,1,2175,-10.7,-7.1,8.7,1.56321),
-(85,1,2175,11.1,-0.4,5.2,3.14843),
-(86,1,2175,11.1,-0.4,5.2,3.14843),
-(91,1,2175,-10.7,-7.1,8.7,1.56321);
-
--- allied_race_intro_quests: 14 строк
-DELETE FROM `allied_race_intro_quests` WHERE `race` IN (27,28,29,30,31,32,34,35,36,37,84,85,86,91);
-INSERT INTO `allied_race_intro_quests` (`race`, `quest`) VALUES
-(27,40009),
-(27,40010),
-(27,40011),
-(27,40123),
-(29,49788),
-(30,49772),
-(34,51486),
-(37,58146),
-(84,79200),
-(85,79200),
-(86,90957),
-(86,90958),
-(91,90957),
-(91,90958);
-
 -- class_expansion_requirement: 129 строк
 DELETE FROM `class_expansion_requirement` WHERE `RaceID` IN (27,28,29,30,31,32,34,35,36,37,84,85,86,91);
 INSERT INTO `class_expansion_requirement` (`ClassID`, `RaceID`, `ActiveExpansionLevel`, `AccountExpansionLevel`) VALUES

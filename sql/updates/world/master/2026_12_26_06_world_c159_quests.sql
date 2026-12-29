@@ -39,11 +39,12 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 4 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (64864,64873,65036,66324);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(64864,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NULL,NULL,'quest_awaken_dracthyr'),
-(64873,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65036,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66324,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(64864,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,'quest_awaken_dracthyr'),
+(64873,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65036,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66324,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 72 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (64863,64864,64865,64866,64871,64872,64873,65036,65046,65049,65050,65052,65057,65060,65063,65073,65074,65075,65087,65097,65098,65100,65101,65307,65615,65701,66324,66513);

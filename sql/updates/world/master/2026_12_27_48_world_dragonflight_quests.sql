@@ -46,11 +46,12 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 4 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (64864,64873,65036,66324);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(64864,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NULL,NULL,'quest_awaken_dracthyr'),
-(64873,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65036,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66324,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(64864,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,'quest_awaken_dracthyr'),
+(64873,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65036,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66324,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 72 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (64863,64864,64865,64866,64871,64872,64873,65036,65046,65049,65050,65052,65057,65060,65063,65073,65074,65075,65087,65097,65098,65100,65101,65307,65615,65701,66324,66513);
@@ -249,9 +250,10 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 2 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (65779,66201);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(65779,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66201,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(65779,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66201,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 132 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (65779,65780,65783,65801,65802,65803,65804,65805,65806,65940,66019,66020,66021,66022,66023,66024,66201,66222,66224,66225,66242,66254,66256,66257,66258,66259,66327,66328,66329,66331,66333,66335,66337,66344,66783,66784,66848,66948,66969,70174,70185,70195,70220,70244);
@@ -450,15 +452,16 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 8 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (65118,65120,65133,65995,65996,66122,66123,77345);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(65118,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65120,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65133,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65995,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65996,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(77345,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(65118,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65120,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65133,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65995,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65996,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(77345,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 147 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (65118,65120,65133,65760,65793,65794,65939,65956,65957,65989,65990,65991,65992,65993,65996,65997,65998,65999,66000,66001,66044,66048,66049,66055,66056,66057,66078,66114,66115,66116,66118,66121,66122,66123,66124,66354,66779,66780,66788,66931,68795,68796,68798,68799,70061,72241,77345);
@@ -653,11 +656,12 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 4 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (64864,64873,65036,66324);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(64864,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NULL,NULL,'quest_awaken_dracthyr'),
-(64873,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65036,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66324,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(64864,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,'quest_awaken_dracthyr'),
+(64873,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65036,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66324,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 72 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (64863,64864,64865,64866,64871,64872,64873,65036,65046,65049,65050,65052,65057,65060,65063,65073,65074,65075,65087,65097,65098,65100,65307,65613,65615,65701,66324,66534);
@@ -796,12 +800,13 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 5 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (65709,65752,65845,65852,65958);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(65709,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65752,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65845,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65852,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65958,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(65709,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65752,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65845,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65852,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65958,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 99 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (65688,65689,65702,65709,65751,65752,65838,65844,65845,65846,65847,65848,65850,65852,65854,65855,65864,65866,65867,65868,65869,65870,65871,65872,65873,65886,65943,65944,65958,65977,66007,66009,66015,66027,66210,66647,66699,67033,67035,67036,70041,70746,70747);
@@ -964,13 +969,14 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 6 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (66029,66030,66039,66087,66163,72519);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(66029,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66030,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66039,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66087,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66163,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(72519,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(66029,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66030,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66039,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66087,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66163,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(72519,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 121 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (65935,65938,65947,65948,65962,66028,66029,66030,66031,66033,66035,66036,66038,66039,66040,66080,66081,66082,66083,66084,66085,66087,66159,66163,66166,66167,66169,66221,66244,66245,66246,66247,66248,66249,66250,66251,66320,66646,66660,66704,70040,70136,70371,70373,72519);
@@ -1113,8 +1119,9 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 1 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (67564);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(67564,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(67564,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 8 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (67100,67137,67295,69946,69979);
@@ -1174,10 +1181,11 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 3 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (67075,67079,72443);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(67075,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(67079,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(72443,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(67075,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(67079,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(72443,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 119 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (67074,67075,67076,67077,67078,67079,67081,67084,70703,72440,72441,72442,72443,72444,72526,75632,75633,75634,75635,75636,75637,75638,75950,75951,75952,75953,76171,76176,77340,77341,77342,77343,77344,77377);
@@ -1325,8 +1333,9 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 1 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (66411);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(66411,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(66411,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 44 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (66409,66410,66411,66414,66415,66417,66418,66431,66440,66443,66444);
@@ -1405,8 +1414,9 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 1 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (66636);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(66636,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(66636,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 71 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (66013,66128,66173,66174,66546,66547,66636,66673,66814,70503,70507);
@@ -1509,8 +1519,9 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 1 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (70899);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(70899,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(70899,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 31 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (70180,70181,70182,70341,70376,70509,70510,70633,70881,70899,70900,72783);
@@ -1768,10 +1779,11 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 3 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (65709,65752,65852);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(65709,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65752,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65852,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(65709,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65752,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65852,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 29 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (65688,65689,65702,65709,65751,65752,65852,65854,65855,67033,67035,67036,70746,70747,70748,71182);
@@ -1939,11 +1951,12 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 4 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (72530,72651,72653,72937);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(72530,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(72651,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(72653,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(72937,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(72530,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(72651,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(72653,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(72937,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 103 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (72529,72530,72532,72533,72534,72650,72651,72652,72653,72654,72655,72657,72659,72660,72661,72670,72674,72679,72831,72832,72833,72900,72921,72933,72934,72936,72937,72940,72946,72947,72948,72950,72951,72988,73069,73181,73399,73404,73405,73406,74291,74335,74354,74356,75023,75244,91467);
@@ -2095,9 +2108,10 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 2 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (67075,67079);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(67075,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(67079,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(67075,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(67079,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 33 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (67074,67075,67076,67077,67078,67079,67081,67084,70703);
@@ -2213,13 +2227,14 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 6 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (75923,76328,76329,76330,76386,76389);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(75923,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(76328,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(76329,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(76330,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(76386,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(76389,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(75923,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(76328,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(76329,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(76330,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(76386,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(76389,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 206 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (75919,75920,75921,75922,75923,76276,76280,76281,76282,76283,76317,76318,76319,76320,76321,76322,76324,76325,76327,76328,76329,76330,76331,76332,76333,76334,76335,76336,76342,76343,76344,76345,76347,76348,76384,76385,76386,76387,76388,76389,76398,76401,76403,76433,76434,76436,76437,76441,76442,76532,77178,77200,77201,77283,77780,77781,77818);
@@ -2448,8 +2463,9 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 1 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (72443);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(72443,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(72443,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 21 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (72440,72441,72442,72443,72444,72526);
@@ -2609,9 +2625,10 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 2 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (79009,81654);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(79009,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(81654,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(79009,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(81654,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 44 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (79009,79010,79011,79012,79013,79014,79015,79016,79017,79018,79019,79020,79021,81654);
@@ -3128,41 +3145,42 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 34 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (65118,65120,65133,65709,65752,65779,65845,65852,65958,65995,65996,66029,66030,66039,66087,66122,66123,66163,66180,66201,66396,72519,72530,72651,72653,72937,74522,75923,76328,76329,76330,76386,76389,77345);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(65118,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65120,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65133,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65709,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65752,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65779,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65845,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65852,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65958,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65995,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65996,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66029,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66030,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66039,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66087,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66163,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66180,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66201,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66396,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(72519,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(72530,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(72651,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(72653,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(72937,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(74522,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(75923,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(76328,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(76329,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(76330,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(76386,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(76389,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(77345,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(65118,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65120,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65133,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65709,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65752,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65779,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65845,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65852,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65958,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65995,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65996,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66029,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66030,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66039,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66087,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66163,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66180,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66201,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66396,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(72519,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(72530,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(72651,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(72653,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(72937,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(74522,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(75923,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(76328,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(76329,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(76330,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(76386,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(76389,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(77345,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 1131 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (65118,65120,65133,65444,65451,65452,65453,65688,65689,65702,65709,65751,65752,65760,65779,65780,65783,65793,65794,65801,65802,65803,65804,65805,65806,65838,65844,65845,65846,65847,65848,65850,65852,65854,65855,65864,65866,65867,65868,65869,65870,65871,65872,65873,65886,65935,65938,65939,65940,65943,65944,65947,65948,65956,65957,65958,65962,65977,65989,65990,65991,65992,65993,65996,65997,65998,65999,66000,66001,66007,66009,66015,66019,66020,66021,66022,66023,66024,66027,66028,66029,66030,66031,66033,66035,66036,66038,66039,66040,66044,66048,66049,66055,66056,66057,66078,66080,66081,66082,66083,66084,66085,66087,66114,66115,66116,66118,66121,66122,66123,66124,66159,66163,66166,66167,66169,66179,66180,66181,66183,66184,66185,66186,66188,66189,66190,66191,66201,66210,66221,66222,66224,66225,66242,66244,66245,66246,66247,66248,66249,66250,66251,66254,66256,66257,66258,66259,66320,66327,66328,66329,66331,66333,66335,66337,66344,66354,66392,66394,66395,66396,66397,66398,66399,66400,66401,66402,66635,66646,66647,66660,66675,66699,66704,66779,66780,66783,66784,66788,66847,66848,66931,66948,66969,67033,67035,67036,67700,68795,68796,68798,68799,69910,69911,69912,69914,70040,70041,70061,70122,70123,70124,70125,70136,70174,70185,70195,70220,70244,70371,70373,70437,70746,70747,72241,72293,72380,72429,72519,72529,72530,72532,72533,72534,72650,72651,72652,72653,72654,72655,72657,72659,72660,72661,72670,72674,72679,72831,72832,72833,72872,72873,72874,72900,72908,72909,72910,72911,72912,72913,72914,72915,72916,72917,72918,72919,72920,72921,72922,72923,72924,72925,72926,72927,72928,72929,72930,72931,72933,72934,72936,72937,72940,72946,72947,72948,72950,72951,72958,72959,72961,72962,72963,72964,72965,72970,72973,72974,72976,72977,72978,72979,72981,72987,72988,73069,73181,73399,73404,73405,73406,74291,74334,74335,74354,74356,74375,74393,74494,74521,74522,74523,74525,74538,74539,74540,74542,74557,74562,74563,75018,75023,75028,75029,75145,75244,75367,75417,75419,75643,75644,75694,75919,75920,75921,75922,75923,76276,76280,76281,76282,76283,76317,76318,76319,76320,76321,76322,76324,76325,76327,76328,76329,76330,76331,76332,76333,76334,76335,76336,76342,76343,76344,76345,76347,76348,76384,76385,76386,76387,76388,76389,76398,76401,76402,76403,76433,76434,76436,76437,76441,76442,76532,77178,77200,77201,77283,77345,77780,77781,77818,78643,78865,91467,91691);
@@ -4339,9 +4357,10 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 2 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (66180,66396);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(66180,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66396,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(66180,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66396,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 64 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (66179,66180,66181,66183,66184,66185,66186,66188,66189,66190,66191,66392,66394,66395,66396,66397,66398,66399,66400,66401,66402,66635);
@@ -4609,9 +4628,10 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 2 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (79009,81654);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(79009,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(81654,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(79009,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(81654,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 462 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (78226,78228,78231,78232,78233,78234,78236,78237,78244,78248,78249,78250,78251,78254,78255,78256,78348,78350,78352,78353,78354,78383,78384,78392,78393,78457,78459,78460,78461,78462,78463,78464,78468,78529,78530,78531,78532,78533,78534,78535,78536,78538,78539,78541,78542,78543,78544,78545,78546,78555,78557,78613,78614,78615,78620,78621,78624,78626,78627,78628,78629,78630,78631,78634,78635,78636,78637,78638,78639,78640,78641,78642,78658,78659,78665,78666,78667,78669,78670,78671,78672,78685,78696,78697,78700,78701,78703,78704,78705,78717,78718,78719,78721,78722,78741,78742,78760,78761,78837,78838,78839,78929,78932,78934,78936,78937,78939,78951,78952,78954,79009,79010,79011,79012,79013,79014,79015,79016,79017,79018,79019,79020,79021,79089,79105,79106,79139,79175,79205,79267,79297,79553,79625,79701,79721,79999,80022,80049,80079,80321,80399,81654,81689,81690,82836,83543,84022);

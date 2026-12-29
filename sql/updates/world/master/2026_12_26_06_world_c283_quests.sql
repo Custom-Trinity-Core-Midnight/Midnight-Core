@@ -109,11 +109,12 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 4 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (85075,87337,87338,87339);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(85075,0,0,0,87340,0,0,0,0,0,0,0,0,0,0,0,0,0,NULL,NULL,''),
-(87337,0,0,0,87290,0,0,0,0,0,0,0,0,0,0,0,0,0,NULL,NULL,''),
-(87338,0,0,0,87337,87340,-87338,0,0,0,0,0,0,0,0,0,0,0,NULL,NULL,''),
-(87339,0,0,0,87337,87340,-87338,0,0,0,0,0,0,0,0,0,0,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(85075,0,0,0,87340,0,0,0,0,0,0,0,0,0,0,0,0,0,''),
+(87337,0,0,0,87290,0,0,0,0,0,0,0,0,0,0,0,0,0,''),
+(87338,0,0,0,87337,87340,-87338,0,0,0,0,0,0,0,0,0,0,0,''),
+(87339,0,0,0,87337,87340,-87338,0,0,0,0,0,0,0,0,0,0,0,'');
 
 -- quest_objectives: 190 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (85075,85076,85077,85078,85079,85080,85081,85082,85083,85084,85255,85256,85258,85259,85260,85261,85262,86182,86183,86184,86185,86186,86187,86188,86189,86190,86191,86192,86194,86195,86348,86349,86350,86351,86352,86353,86354,86355,86356,86357,86358,86359,86360,86361,86362,86392,86587,86588,86589,86590,86591,86592,86593,86594,86595,86601,86602,86603,86604,86605,86606,86607,87291,87292,87293,87294,87337,87338,87339,87340,87408,87409,87410,87411,87412,87413,87414,87415,88656,88657,88658,88660,88662,88663,88664,88665,88666,88667,88668,88669,88670,88671,88672);

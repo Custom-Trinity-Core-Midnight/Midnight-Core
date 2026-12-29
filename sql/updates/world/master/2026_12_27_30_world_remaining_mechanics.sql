@@ -276,7 +276,7 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `Diffic
 (272179,1,0,0,'',19,0,100,0,47968,0,0,0,0,'',143,5419,0,0,0,0,0,0,NULL,7,0,0,0,0,NULL,0.0,0.0,0.0,0.0,'On player accepted quest Signs and Portents (47968) - Player who accepted quest: Start conversation (5419) Actors<Cyril White (59730)> (first line 12142)');
 
 -- spell_script_names: 108 строк
-INSERT INTO `spell_script_names` (`spell_id`, `ScriptName`) VALUES
+INSERT IGNORE INTO `spell_script_names` (`spell_id`, `ScriptName`) VALUES
 (172,'spell_gen_trigger_exclude_caster_aura_spell'),
 (348,'spell_warl_immolate'),
 (686,'spell_warl_shadow_bolt'),

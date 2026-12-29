@@ -74,13 +74,14 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 6 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (75923,76328,76329,76330,76386,76389);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(75923,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(76328,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(76329,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(76330,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(76386,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(76389,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(75923,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(76328,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(76329,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(76330,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(76386,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(76389,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 206 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (75919,75920,75921,75922,75923,76276,76280,76281,76282,76283,76317,76318,76319,76320,76321,76322,76324,76325,76327,76328,76329,76330,76331,76332,76333,76334,76335,76336,76342,76343,76344,76345,76347,76348,76384,76385,76386,76387,76388,76389,76398,76401,76403,76433,76434,76436,76437,76441,76442,76532,77178,77200,77201,77283,77780,77781,77818);

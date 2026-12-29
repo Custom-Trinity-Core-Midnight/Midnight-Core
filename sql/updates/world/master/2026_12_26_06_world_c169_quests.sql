@@ -58,15 +58,16 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 8 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (65118,65120,65133,65995,65996,66122,66123,77345);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(65118,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65120,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65133,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65995,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(65996,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(66123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(77345,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(65118,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65120,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65133,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65995,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(65996,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(66123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(77345,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,'');
 
 -- quest_objectives: 147 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (65118,65120,65133,65760,65793,65794,65939,65956,65957,65989,65990,65991,65992,65993,65996,65997,65998,65999,66000,66001,66044,66048,66049,66055,66056,66057,66078,66114,66115,66116,66118,66121,66122,66123,66124,66354,66779,66780,66788,66931,68795,68796,68798,68799,70061,72241,77345);

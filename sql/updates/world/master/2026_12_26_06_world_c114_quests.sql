@@ -83,17 +83,18 @@ INSERT INTO `quest_template` (`ID`, `QuestType`, `QuestLevel`, `QuestPackageID`,
 
 -- quest_template_addon: 10 строк
 DELETE FROM `quest_template_addon` WHERE `ID` IN (57102,57261,57584,57677,57715,57719,59774,60052,60292,60735);
-INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `AcceptConversationID`, `RewardConversationID`, `ScriptName`) VALUES
-(57102,0,0,0,59774,0,0,0,0,0,0,0,0,0,0,0,0,0,NULL,NULL,''),
-(57261,0,0,0,60735,0,0,0,0,0,0,0,0,0,0,0,0,0,NULL,NULL,''),
-(57584,0,0,0,57102,0,0,0,0,0,0,0,0,0,0,0,0,0,NULL,NULL,''),
-(57677,0,0,0,57261,0,0,0,0,0,0,0,0,0,0,0,0,0,NULL,NULL,''),
-(57715,0,32,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NULL,NULL,''),
-(57719,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(59774,0,0,0,59773,0,0,0,0,0,0,0,0,0,0,0,0,0,NULL,NULL,''),
-(60052,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(60292,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,NULL,NULL,''),
-(60735,0,0,0,57584,0,0,0,0,0,0,0,0,0,0,0,0,0,NULL,NULL,'');
+INSERT INTO `quest_template_addon` (`ID`, `MaxLevel`, `AllowableClasses`, `SourceSpellID`, `PrevQuestID`, `NextQuestID`, `ExclusiveGroup`, `BreadcrumbForQuestId`, `RewardMailTemplateID`, `RewardMailDelay`, `RequiredSkillID`, `RequiredSkillPoints`, `RequiredMinRepFaction`, `RequiredMaxRepFaction`, `RequiredMinRepValue`, `RequiredMaxRepValue`, `ProvidedItemCount`, `SpecialFlags`, `ScriptName`)
+VALUES
+(57102,0,0,0,59774,0,0,0,0,0,0,0,0,0,0,0,0,0,''),
+(57261,0,0,0,60735,0,0,0,0,0,0,0,0,0,0,0,0,0,''),
+(57584,0,0,0,57102,0,0,0,0,0,0,0,0,0,0,0,0,0,''),
+(57677,0,0,0,57261,0,0,0,0,0,0,0,0,0,0,0,0,0,''),
+(57715,0,32,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,''),
+(57719,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(59774,0,0,0,59773,0,0,0,0,0,0,0,0,0,0,0,0,0,''),
+(60052,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(60292,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,''),
+(60735,0,0,0,57584,0,0,0,0,0,0,0,0,0,0,0,0,0,'');
 
 -- quest_objectives: 209 строк
 DELETE FROM `quest_objectives` WHERE `QuestID` IN (57037,57102,57261,57263,57264,57265,57266,57267,57269,57288,57291,57446,57447,57584,57676,57677,57709,57710,57711,57713,57714,57715,57716,57717,57719,57909,57977,58771,58799,58800,58843,58976,58977,58978,58979,58980,59147,59196,59197,59198,59199,59200,59426,59773,59774,59920,60005,60006,60007,60008,60009,60013,60052,60053,60054,60055,60056,60180,60217,60218,60219,60220,60221,60222,60223,60224,60225,60226,60229,60292,60735,61096,61107);
