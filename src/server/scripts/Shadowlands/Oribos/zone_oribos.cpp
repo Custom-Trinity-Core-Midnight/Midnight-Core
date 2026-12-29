@@ -1669,11 +1669,6 @@ private:
         OnCheckPhase(player);
     }
 
-    void OnPlayerResurrect(Player* player) override
-    {
-        OnCheckPhase(player);
-    }
-
     void OnQuestStatusChange(Player* player, uint32 questId) override
     {
         OnCheckPhase(player);

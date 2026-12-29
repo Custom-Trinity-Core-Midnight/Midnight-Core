@@ -491,7 +491,7 @@ struct npc_snowdrift_novice : public ScriptedAI
         {
             damage = 0;
             me->SetReactState(REACT_PASSIVE);
-            me->SetUnitFlag(UNIT_FLAG_NON_ATTACKABLE | UNIT_FLAG_NOT_SELECTABLE);
+            me->SetUnitFlag(UNIT_FLAG_NON_ATTACKABLE | UNIT_FLAG_UNINTERACTIBLE);
             me->SetFaction(35);
             me->AttackStop();
             me->CombatStop();
@@ -578,7 +578,7 @@ struct npc_snowdrift_miniboss : public ScriptedAI
             damage = 0;
             me->SetFaction(35);
             me->SetReactState(REACT_PASSIVE);
-            me->SetUnitFlag(UNIT_FLAG_NON_ATTACKABLE | UNIT_FLAG_NOT_SELECTABLE);
+            me->SetUnitFlag(UNIT_FLAG_NON_ATTACKABLE | UNIT_FLAG_UNINTERACTIBLE);
             me->CombatStop();
             events.Reset();
             stillInFight = false;

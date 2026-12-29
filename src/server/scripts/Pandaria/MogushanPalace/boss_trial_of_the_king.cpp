@@ -319,7 +319,7 @@ struct mob_whirling_dervish : public ScriptedAI
     mob_whirling_dervish(Creature* creature) : ScriptedAI(creature)
     {
         me->CastSpell(me, SPELL_WIRHLING_DERVISH_2, false);
-        me->ForcedDespawn(10000);
+        me->DespawnOrUnsummon(10s);
     }
 
     EventMap events;

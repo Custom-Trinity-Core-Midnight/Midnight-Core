@@ -20,6 +20,7 @@
 #include "Containers.h"
 #include "Creature.h"
 #include "GameObject.h"
+#include "GameObjectAI.h"
 #include "InstanceScript.h"
 #include "Map.h"
 #include "MotionMaster.h"
@@ -110,7 +111,7 @@ public:
                         if (state == DONE)
                             PhasingHandler::ResetPhaseShift(chest);
                         else
-                            PhasingHandler::AddPhase(chest, 176);
+                            PhasingHandler::AddPhase(chest, 176, true);
                     }
                     break;
                 case DATA_GEKKAN:
@@ -136,7 +137,7 @@ public:
                     break;
                 case GO_TRIAL_CHEST:
                     trialChestGUID = go->GetGUID();
-                    PhasingHandler::AddPhase(go, 176);
+                    PhasingHandler::AddPhase(go, 176, true);
                     break;
                 case GO_DOOR_AFTER_TRIAL:
                     doorAfterTrialGUID = go->GetGUID();

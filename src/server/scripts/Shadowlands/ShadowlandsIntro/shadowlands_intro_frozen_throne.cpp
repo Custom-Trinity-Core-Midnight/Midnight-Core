@@ -1859,7 +1859,7 @@ public:
             player->RemoveAura(SPELL_SHATTERED_SKY_SKYBOX);
     }
 
-    void OnPlayerJustDied(Player* player) override
+    void OnPlayerKilledByCreature(Creature* /*killer*/, Player* player) override
     {
         player->ResurrectPlayer(0.3f);
         player->TeleportTo(2147, -580.370f, 2210.814f, 544.852f, 0.032f);

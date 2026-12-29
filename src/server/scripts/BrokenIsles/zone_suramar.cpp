@@ -36,7 +36,7 @@ public:
         UseSpellMasquerade(player, player->GetAreaId(), true);
     }
 
-    void OnUpdateArea(Player* player, uint32 newArea, uint32 /*oldArea*/) override
+    void OnUpdateZone(Player* player, uint32 /*newZone*/, uint32 newArea) override
     {
         UseSpellMasquerade(player, newArea, false);
     }
@@ -75,7 +75,7 @@ struct npc_cyrille_107350 : ScriptedAI
 
     bool OnGossipSelect(Player* player, uint32 /*menuId*/, uint32 gossipListId) override
     {
-        if (player->HasQuest(QUEST_MAKE_YOUR_MARK) && gossipListId == 0)
+        if (player->IsActiveQuest(QUEST_MAKE_YOUR_MARK) && gossipListId == 0)
         {
             player->KilledMonsterCredit(107350);
             CloseGossipMenuFor(player);
@@ -87,7 +87,7 @@ struct npc_cyrille_107350 : ScriptedAI
     void MoveInLineOfSight(Unit* who) override
     {
         if (Player* player = who->ToPlayer())
-            if (me->IsWithinDistInMap(player, 15.0f) && player->HasQuest(QUEST_MAKE_YOUR_MARK))
+            if (me->IsWithinDistInMap(player, 15.0f) && player->IsActiveQuest(QUEST_MAKE_YOUR_MARK))
                 me->SetNpcFlag(NPCFlags(UNIT_NPC_FLAG_SPELLCLICK));
     }
 };
@@ -98,7 +98,7 @@ struct npc_lorin_107349 : ScriptedAI
 
     bool OnGossipSelect(Player* player, uint32 /*menuId*/, uint32 gossipListId) override
     {
-        if (player->HasQuest(QUEST_MAKE_YOUR_MARK) && gossipListId == 0)
+        if (player->IsActiveQuest(QUEST_MAKE_YOUR_MARK) && gossipListId == 0)
         {
             player->KilledMonsterCredit(107349);
             CloseGossipMenuFor(player);
@@ -110,7 +110,7 @@ struct npc_lorin_107349 : ScriptedAI
     void MoveInLineOfSight(Unit* who) override
     {
         if (Player* player = who->ToPlayer())
-            if (me->IsWithinDistInMap(player, 15.0f) && player->HasQuest(QUEST_MAKE_YOUR_MARK))
+            if (me->IsWithinDistInMap(player, 15.0f) && player->IsActiveQuest(QUEST_MAKE_YOUR_MARK))
                 me->SetNpcFlag(NPCFlags(UNIT_NPC_FLAG_SPELLCLICK));
     }
 };
@@ -121,7 +121,7 @@ struct npc_sylessa_107348 : ScriptedAI
 
     bool OnGossipSelect(Player* player, uint32 /*menuId*/, uint32 gossipListId) override
     {
-        if (player->HasQuest(QUEST_MAKE_YOUR_MARK) && gossipListId == 0)
+        if (player->IsActiveQuest(QUEST_MAKE_YOUR_MARK) && gossipListId == 0)
         {
             player->KilledMonsterCredit(107348);
             CloseGossipMenuFor(player);
@@ -133,7 +133,7 @@ struct npc_sylessa_107348 : ScriptedAI
     void MoveInLineOfSight(Unit* who) override
     {
         if (Player* player = who->ToPlayer())
-            if (me->IsWithinDistInMap(player, 15.0f) && player->HasQuest(QUEST_MAKE_YOUR_MARK))
+            if (me->IsWithinDistInMap(player, 15.0f) && player->IsActiveQuest(QUEST_MAKE_YOUR_MARK))
                 me->SetNpcFlag(NPCFlags(UNIT_NPC_FLAG_SPELLCLICK));
     }
 };
@@ -144,7 +144,7 @@ struct npc_gondolier_107225 : ScriptedAI
 
     bool OnGossipSelect(Player* player, uint32 /*menuId*/, uint32 gossipListId) override
     {
-        if (player->HasQuest(QUEST_THE_GONDOLIER) && gossipListId == 0)
+        if (player->IsActiveQuest(QUEST_THE_GONDOLIER) && gossipListId == 0)
         {
             player->KilledMonsterCredit(107225);
             CloseGossipMenuFor(player);
@@ -196,7 +196,7 @@ struct npc_astoril : ScriptedAI
 
     bool OnGossipSelect(Player* player, uint32 /*menuId*/, uint32 gossipListId) override
     {
-        if (player->HasQuest(QUEST_A_WAY_BACK_IN) && gossipListId == 0)
+        if (player->IsActiveQuest(QUEST_A_WAY_BACK_IN) && gossipListId == 0)
         {
             player->KilledMonsterCredit(100226);
             CloseGossipMenuFor(player);

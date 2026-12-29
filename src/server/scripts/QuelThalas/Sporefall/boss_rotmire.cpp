@@ -214,7 +214,7 @@ namespace Scripts::QuelThalas::Sporefall::Rotmire
                 }
             }
 
-            DoMeleeAttackIfReady();
+            me->DoMeleeAttackIfReady();
         }
 
     private:
@@ -362,7 +362,7 @@ namespace Scripts::QuelThalas::Sporefall::Rotmire
             if (!UpdateVictim())
                 return;
 
-            DoMeleeAttackIfReady();
+            me->DoMeleeAttackIfReady();
         }
 
     private:

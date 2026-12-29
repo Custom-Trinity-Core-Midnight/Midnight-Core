@@ -68,7 +68,6 @@ void AddSC_boss_sasszine();
 void AddSC_boss_sisters_of_moon();
 void AddSC_instance_tomb_of_sargeras();
 void AddSC_tomb_of_sargeras();
-void AddSC_full_content_BrokenIsles();
 void AddSC_boss_archdruid_glaidalis();
 void AddSC_boss_cenarius();
 void AddSC_boss_dargrul_the_underking();
@@ -161,7 +160,6 @@ void AddBrokenIslesScripts()
     AddSC_boss_sisters_of_moon();
     AddSC_instance_tomb_of_sargeras();
     AddSC_tomb_of_sargeras();
-    AddSC_full_content_BrokenIsles();
     AddSC_boss_archdruid_glaidalis();
     AddSC_boss_cenarius();
     AddSC_boss_dargrul_the_underking();

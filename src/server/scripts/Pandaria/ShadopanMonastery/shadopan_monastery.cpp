@@ -354,7 +354,7 @@ class spell_shadopan_apparitions : public AuraScript
         caster->GetCreatureListWithEntryInGrid(vestigeList, NPC_VESTIGE_OF_HATRED, 20.0f);
         caster->GetCreatureListWithEntryInGrid(fragmentList, NPC_FRAGMENT_OF_HATRED, 20.0f);
 
-        uint32 triggerSpell = GetSpellInfo()->GetEffect(0).TriggerSpell;
+        uint32 triggerSpell = GetSpellInfo()->GetEffect(EFFECT_0).TriggerSpell;
 
         for (Creature* hatred : residualList)
             if (hatred->IsAlive())

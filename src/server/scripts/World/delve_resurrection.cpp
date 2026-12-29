@@ -278,7 +278,7 @@ class DelveResPlayerScript : public PlayerScript
 public:
     DelveResPlayerScript() : PlayerScript("DelveResPlayerScript") { }
 
-    void OnPlayerJustDied(Player* player) override
+    void OnPlayerKilledByCreature(Creature* /*killer*/, Player* player) override
     {
         DelveRes::Manager::Instance()->OnJustDied(player);
         if (!player)
@@ -293,7 +293,7 @@ public:
             DelveRes::Manager::Instance()->SetLives(map, remaining);
     }
 
-    void OnPlayerResurrect(Player* player) override
+    void OnPlayerRepop(Player* player) override
     {
         DelveRes::Manager::Instance()->OnResurrect(player);
     }

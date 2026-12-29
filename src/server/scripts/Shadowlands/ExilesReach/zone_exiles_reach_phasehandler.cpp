@@ -340,12 +340,6 @@ public:
         CheckExilesReachPhase(player);
     }
 
-    // ON RELEASE SPIRIT --------------------------------------------------------------------------------------------------------------------------------------------- >
-    void OnPlayerResurrect(Player* player) override
-    {
-        CheckExilesReachPhase(player);
-    }
-
     // ON PLAYER LOGIN ----------------------------------------------------------------------------------------------------------------------------------------------- >
     void OnLogin(Player* player, bool /*firstLogin*/) override
     {
