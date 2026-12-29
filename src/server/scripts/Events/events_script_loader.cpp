@@ -33,6 +33,18 @@ void AddSC_event_zalazane_fall();
 void AddSC_boss_doomwalker_anniversary();
 void AddSC_boss_lord_kazzak_anniversary();
 
+void AddSC_darkmoon_whack_gnoll();
+void AddSC_darkmoon_tonk();
+void AddSC_darkmoon_shooting_gallery();
+void AddSC_darkmoon_roller_coaster();
+void AddSC_darkmoon_ring_toss();
+void AddSC_darkmoon_rabbit();
+void AddSC_darkmoon_mount_race();
+void AddSC_darkmoon_island();
+void AddSC_darkmoon_firebird_challenge();
+void AddSC_darkmoon_dance_battle();
+void AddSC_darkmoon_canon();
+void AddSC_DarkmoonBlightBoard();
 // The name of this function should match:
 // void Add${NameOfDirectory}Scripts()
 void AddEventsScripts()
@@ -53,4 +65,16 @@ void AddEventsScripts()
     // Anniversary
     AddSC_boss_doomwalker_anniversary();
     AddSC_boss_lord_kazzak_anniversary();
+    AddSC_darkmoon_whack_gnoll();
+    AddSC_darkmoon_tonk();
+    AddSC_darkmoon_shooting_gallery();
+    AddSC_darkmoon_roller_coaster();
+    AddSC_darkmoon_ring_toss();
+    AddSC_darkmoon_rabbit();
+    AddSC_darkmoon_mount_race();
+    AddSC_darkmoon_island();
+    AddSC_darkmoon_firebird_challenge();
+    AddSC_darkmoon_dance_battle();
+    AddSC_darkmoon_canon();
+    AddSC_DarkmoonBlightBoard();
 }

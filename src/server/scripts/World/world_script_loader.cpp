@@ -35,6 +35,18 @@ void AddSC_xp_boost();
 void AddSC_chat_log();
 void AddSC_duel_reset();
 
+void AddSC_boss_volkaal();
+void AddSC_boss_rezan();
+void AddSC_tirisfal_glades();
+void AddSC_campaign_visions_of_a_shadowed_sun();
+void AddSC_drustvar_chapter_1_the_final_effigy();
+void AddSC_drustvar_chapter_3_an_airtight_alibi();
+void AddSC_stormwind_city();
+void AddSC_zone_boralus();
+void AddSC_delve_resurrection();
+void AddSC_delve_mode();
+void AddSC_full_content_World();
+void AddSC_npc_unquestionably_griftah();
 // The name of this function should match:
 // void Add${NameOfDirectory}Scripts()
 void AddWorldScripts()
@@ -58,4 +70,16 @@ void AddWorldScripts()
     AddSC_duel_reset();
     if (sWorld->getIntConfig(CONFIG_XP_BOOST_DAYMASK) != 0)
         AddSC_xp_boost();
+    AddSC_boss_volkaal();
+    AddSC_boss_rezan();
+    AddSC_tirisfal_glades();
+    AddSC_campaign_visions_of_a_shadowed_sun();
+    AddSC_drustvar_chapter_1_the_final_effigy();
+    AddSC_drustvar_chapter_3_an_airtight_alibi();
+    AddSC_stormwind_city();
+    AddSC_zone_boralus();
+    AddSC_delve_resurrection();
+    AddSC_delve_mode();
+    AddSC_full_content_World();
+    AddSC_npc_unquestionably_griftah();
 }
