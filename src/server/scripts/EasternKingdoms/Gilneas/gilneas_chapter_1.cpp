@@ -57,6 +57,7 @@ namespace Scripts::EasternKingdoms::Gilneas::Chapter1
         namespace GilneasCityGuard
         {
             static constexpr uint32 SeekRampagingWorgen = 1;
+            static constexpr uint32 SayIdlePhrase = 2;
         }
     }
 
@@ -296,10 +297,16 @@ struct npc_gilneas_city_guard : public ScriptedAI
 {
     npc_gilneas_city_guard(Creature* creature) : ScriptedAI(creature) { }
 
+    void JustEngagedWith(Unit* /*who*/) override
+    {
+        Talk(0);
+    }
+
     void Reset() override
     {
         _events.Reset();
         _events.ScheduleEvent(Events::GilneasCityGuard::SeekRampagingWorgen, 1s, 2s);
+        _events.ScheduleEvent(Events::GilneasCityGuard::SayIdlePhrase, 15s, 30s);
     }
 
     void UpdateAI(uint32 diff) override
@@ -313,6 +320,11 @@ struct npc_gilneas_city_guard : public ScriptedAI
                 case Events::GilneasCityGuard::SeekRampagingWorgen:
                     SeekRampagingWorgen();
                     _events.ScheduleEvent(Events::GilneasCityGuard::SeekRampagingWorgen, 1s, 2s);
+                    break;
+                case Events::GilneasCityGuard::SayIdlePhrase:
+                    if (!me->IsInCombat() && me->IsAlive())
+                        Talk(1);
+                    _events.ScheduleEvent(Events::GilneasCityGuard::SayIdlePhrase, 45s, 75s);
                     break;
                 default:
                     break;
