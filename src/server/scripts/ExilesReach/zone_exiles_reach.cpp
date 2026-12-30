@@ -5405,7 +5405,8 @@ struct npc_re_sized_boar_q56034 : public ScriptedAI
 
     void JustAppeared() override
     {
-        _events.ScheduleEvent(EVENT_BOAR_GROW, 1s);
+        _events.ScheduleEvent(EVENT_BOAR_GROW, 2s);
+        me->DespawnOrUnsummon(16s);
     }
 
     void MovementInform(uint32 uiType, uint32 uiId) override
