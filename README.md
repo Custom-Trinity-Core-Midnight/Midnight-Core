@@ -1,6 +1,7 @@
-# TrinityCoreCUSTOM
+# Midnight-Core
+Midnight-Core - custom work with TrinityCore Open Source MMO Framework (master = 12.1.7.71586
 
-**Custom Trinity Core — Midnight** — форк [TrinityCore](https://github.com/TrinityCore/TrinityCore) (ветка `master`, retail-клиент 12.x «Midnight»), в котором реализуется официальный контент официальных серверов World of Warcraft.
+**Midnight-Core — Midnight** — форк [TrinityCore](https://github.com/TrinityCore/TrinityCore) (ветка `master`, retail-клиент 12.x «Midnight»), в котором реализуется официальный контент официальных серверов World of Warcraft.
 
 [English](#english) · [Русский](#русский)
 
@@ -10,7 +11,7 @@
 
 ### About the project
 
-TrinityCoreCUSTOM is a fork of [TrinityCore](https://github.com/TrinityCore/TrinityCore) (`master`, retail) whose goal is to implement official World of Warcraft server content and mechanics on the open-source core. The target client is **WoW: Midnight (12.x)** — `CURRENT_EXPANSION = EXPANSION_MIDNIGHT` (`src/server/game/Miscellaneous/SharedDefines.h:107`).
+Midnight-Core is a fork of [TrinityCore](https://github.com/TrinityCore/TrinityCore) (`master`, retail) whose goal is to implement official World of Warcraft server content and mechanics on the open-source core. The target client is **WoW: Midnight (12.x)** — `CURRENT_EXPANSION = EXPANSION_MIDNIGHT` (`src/server/game/Miscellaneous/SharedDefines.h:107`).
 
 | | |
 |---|---|
@@ -130,7 +131,7 @@ GNU GPL v2 — see [COPYING](COPYING). Copyright of the TrinityCore code belongs
 
 ### О проекте
 
-TrinityCoreCUSTOM — форк [TrinityCore](https://github.com/TrinityCore/TrinityCore) (ветка `master`, retail), цель которого — реализация официального контента и механик официальных серверов World of Warcraft на открытом ядре. Целевой клиент — **WoW: Midnight (12.x)**: `CURRENT_EXPANSION = EXPANSION_MIDNIGHT` (`src/server/game/Miscellaneous/SharedDefines.h:107`).
+Midnight-Core — форк [TrinityCore](https://github.com/TrinityCore/TrinityCore) (ветка `master`, retail), цель которого — реализация официального контента и механик официальных серверов World of Warcraft на открытом ядре. Целевой клиент — **WoW: Midnight (12.x)**: `CURRENT_EXPANSION = EXPANSION_MIDNIGHT` (`src/server/game/Miscellaneous/SharedDefines.h:107`).
 
 | | |
 |---|---|
