@@ -66,6 +66,8 @@ void AddSC_boss_nefarian();
 void AddSC_instance_blackwing_lair();
 void AddSC_instance_deadmines();             //Deadmines
 void AddSC_gilneas_chapter_1();              //Gilneas
+void AddSC_zone_gilneas_chapter_1();
+void AddSC_zone_gilneas_chapter_2();
 void AddSC_gnomeregan();                     //Gnomeregan
 void AddSC_instance_gnomeregan();
 void AddSC_instance_grim_batol();            //Grim Batol
@@ -277,6 +279,8 @@ void AddEasternKingdomsScripts()
     AddSC_instance_blackwing_lair();
     AddSC_instance_deadmines();             //Deadmines
     AddSC_gilneas_chapter_1();              //Gilneas
+    AddSC_zone_gilneas_chapter_1();
+    AddSC_zone_gilneas_chapter_2();
     AddSC_gnomeregan();                     //Gnomeregan
     AddSC_instance_gnomeregan();
     AddSC_instance_grim_batol();            //Grim Batol
