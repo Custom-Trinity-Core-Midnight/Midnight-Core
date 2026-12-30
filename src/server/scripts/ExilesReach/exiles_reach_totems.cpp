@@ -26,16 +26,19 @@
 namespace
 {
 
-// Verified on the Wowhead Purge the Totems page (quest=55881, 2026-12-30):
+// Verified on the Wowhead Purge the Totems page (quest=55881, 2026-12-30, incl. view-source):
 //   - Quest 55881 "Purge the Totems" (Set fire to 5 Harpy Totems / Harpy Totems burned (5))
 //   - Side: Alliance; Relevant Locations: Exile's Reach (map 2175)
 //   - Level 6 (req. 6); Difficulty 6/9; Start/End: Henry Garrick
 //   - Progress: "The totems are not particularly powerful. A simple light and tinder should do."
 //   - Completion: "The foul magic in this area is dissipating. I think we're safe for now."
-//   - Reward: Wand of Delugion (DB-handled); 8 Expeditionary items; 880 experience; Level 6/16.
-// NOT page-confirmed (kept, unverified):
-//   - objective ID 389809 (the page shows the text/counter, not the numeric ID)
-//   - totem entry 327146 (the page shows the name "Harpy Totems", not the entry ID)
+//   - Page source: objective text links /object=327146/harpy-totem, counter "Harpy Totems burned" x5
+//     links the same object 327146 -> HarpyTotemEntry 327146 confirmed by the page.
+//   - Page source g_quests[55881]: level 6, reqlevel 6, side 1, xp 875, money 1720,
+//     itemchoices 175200/175238/175202/175233/175201/175199/175231; reward Wand of Delugion (item=10445).
+// Cross-checked in Zworld.quest_objectives: ID 389809, QuestID 55881, Type 2 (object),
+//   ObjectID 327146, Amount 5, "Harpy Totems burned" -> PurgeTheTotemsObjective 389809 confirmed by DB.
+//   (The page itself shows the objective text/counter only, no numeric objective ID.)
 constexpr uint32 PurgeTheTotemsQuest = 55881;
 
 constexpr uint32 PurgeTheTotemsObjective = 389809;
