@@ -131,9 +131,13 @@ void AddShadowlandsExpandedScripts()
     AddSC_mists_of_tirna_scithe();
     AddSC_zone_ardenweald();
     AddSC_zone_bastion();
-    AddSC_zone_exiles_reach_alliance();
-    AddSC_zone_exiles_reach_horde();
-    AddSC_zone_exiles_reach_phasehandler();
+    // Старый набор Shadowlands/ExilesReach отключён: в Zworld привязаны скрипты нового набора
+    // src/server/scripts/ExilesReach (имена старых скриптов не используются), а PlayerScript-хуки
+    // old-набора (exiles_reach_a / h / zone_exiles_reach_h / exiles_reach_phasehandler) активны всегда
+    // и конфликтуют с новым player_exiles_reach_ship_crash и фазами из БД.
+    // AddSC_zone_exiles_reach_alliance();
+    // AddSC_zone_exiles_reach_horde();
+    // AddSC_zone_exiles_reach_phasehandler();
     AddSC_zone_korthia();
     AddSC_zone_oribos();
     AddSC_zone_the_maw_part_one();
