@@ -23,11 +23,24 @@
 #include "Player.h"
 #include "SpawnData.h"
 
-namespace
-{
-constexpr uint32 PurgeTheTotemsQuest = 55881;
-constexpr uint32 PurgeTheTotemsObjective = 389809;
-constexpr uint32 HarpyTotemEntry = 327146;
+namespace
+{
+
+// Verified on the Wowhead Purge the Totems page (quest=55881, 2026-12-30):
+//   - Quest 55881 "Purge the Totems" (Set fire to 5 Harpy Totems / Harpy Totems burned (5))
+//   - Side: Alliance; Relevant Locations: Exile's Reach (map 2175)
+//   - Level 6 (req. 6); Difficulty 6/9; Start/End: Henry Garrick
+//   - Progress: "The totems are not particularly powerful. A simple light and tinder should do."
+//   - Completion: "The foul magic in this area is dissipating. I think we're safe for now."
+//   - Reward: Wand of Delugion (DB-handled); 8 Expeditionary items; 880 experience; Level 6/16.
+// NOT page-confirmed (kept, unverified):
+//   - objective ID 389809 (the page shows the text/counter, not the numeric ID)
+//   - totem entry 327146 (the page shows the name "Harpy Totems", not the entry ID)
+constexpr uint32 PurgeTheTotemsQuest = 55881;
+
+constexpr uint32 PurgeTheTotemsObjective = 389809;
+
+constexpr uint32 HarpyTotemEntry = 327146;
 
 bool HarpyTotemCanReceiveCredit(Player const* player, GameObject const* totem)
 {
