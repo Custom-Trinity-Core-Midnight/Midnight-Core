@@ -17,7 +17,6 @@
 
 #include "ScriptMgr.h"
 #include "gilneas.h"
-#include "Log.h"
 #include "CreatureAIImpl.h"
 #include "MotionMaster.h"
 #include "MoveSplineInit.h"
@@ -331,14 +330,6 @@ struct npc_gilneas_city_guard : public ScriptedAI
             }
         }
 
-        // TEMPORARY DIAGNOSTIC
-        _diagTimer += diff;
-        if (_diagTimer >= DiagInterval)
-        {
-            _diagTimer = 0;
-            Diag();
-        }
-
         if (!UpdateVictim())
         {
             ReturnToPost();
@@ -438,74 +429,7 @@ private:
         if (me->GetMotionMaster()->GetCurrentMovementGeneratorType() == CHASE_MOTION_TYPE)
             return;
 
-        TC_LOG_INFO("scripts.gilneas", "GUARD {} re-arming chase on worgen {}",
-            me->GetGUID().ToString(), victim->GetGUID().ToString());
-
         me->StartDefaultCombatMovement(victim);
-    }
-
-    // TEMPORARY DIAGNOSTIC: one line per guard whenever a worgen is close by, so we
-    // can see which link of the chain is broken: no victim, victim without chase,
-    // chase that cannot reach, or a guard stuck in evade.
-    void Diag()
-    {
-        if (!me->IsAlive())
-            return;
-
-        std::vector<Creature*> worgen;
-        me->GetCreatureListWithEntryInGrid(worgen, Creatures::RampagingWorgen, 50.0f);
-
-        Creature* nearest = nullptr;
-        float nearestDistance = 0.0f;
-        for (Creature* worgenCreature : worgen)
-        {
-            float distance = me->GetDistance2d(worgenCreature);
-            if (!nearest || distance < nearestDistance)
-            {
-                nearest = worgenCreature;
-                nearestDistance = distance;
-            }
-        }
-
-        if (!nearest || nearestDistance > DiagRadius)
-            return;
-
-        Unit* victim = me->GetVictim();
-
-        // Only log transitions: 30 guards sampling every 2 seconds flooded Server.log
-        // with ~15 lines per second and buried everything else.
-        DiagState nowState;
-        nowState.inCombat = me->IsInCombat();
-        nowState.victimEntry = victim ? victim->GetEntry() : 0;
-        nowState.evade = me->IsInEvadeMode();
-        nowState.cannotReach = me->CanNotReachTarget();
-        nowState.motion = uint8(me->GetMotionMaster()->GetCurrentMovementGeneratorType());
-        nowState.distance = int32(nearestDistance);
-        if (nowState == _lastDiagState)
-            return;
-
-        _lastDiagState = nowState;
-
-        TC_LOG_INFO("scripts.gilneas", "GUARD DIAG {} inCombat {} victim {} engaged {} evade {} motion {} cannotReach {} notMove {} homeDist {:.1f} | worgen dist {:.1f} alive {} inCombat {} evade {} cannotReach {} motion {} victim {} | canSee {} canAttack {} accessible {}",
-            me->GetGUID().ToString(),
-            me->IsInCombat(),
-            victim ? victim->GetEntry() : 0,
-            me->IsEngaged(),
-            me->IsInEvadeMode(),
-            uint32(me->GetMotionMaster()->GetCurrentMovementGeneratorType()),
-            me->CanNotReachTarget(),
-            me->HasUnitState(UNIT_STATE_NOT_MOVE),
-            me->GetDistance(me->GetHomePosition()),
-            nearestDistance,
-            nearest->IsAlive(),
-            nearest->IsInCombat(),
-            nearest->IsInEvadeMode(),
-            nearest->CanNotReachTarget(),
-            uint32(nearest->GetMotionMaster()->GetCurrentMovementGeneratorType()),
-            nearest->GetVictim() ? nearest->GetVictim()->GetEntry() : 0,
-            me->CanSeeOrDetect(nearest),
-            me->CanCreatureAttack(nearest),
-            nearest->isInAccessiblePlaceFor(me));
     }
 
     // Walk back to the spawn point once combat is over, otherwise the guards pile
@@ -532,30 +456,7 @@ private:
     // Distance from the home position that still counts as "at the post".
     static constexpr float ReturnHomeDistance = 5.0f;
 
-    // TEMPORARY DIAGNOSTIC knobs.
-    static constexpr uint32 DiagInterval = 2000;
-    static constexpr float DiagRadius = 30.0f;
-
-    // Everything Diag() logs, reduced to the fields that matter for a transition.
-    struct DiagState
-    {
-        bool inCombat = false;
-        uint32 victimEntry = 0;
-        bool evade = false;
-        bool cannotReach = false;
-        uint8 motion = 0;
-        int32 distance = -1;
-
-        bool operator==(DiagState const& other) const
-        {
-            return inCombat == other.inCombat && victimEntry == other.victimEntry && evade == other.evade
-                && cannotReach == other.cannotReach && motion == other.motion && distance == other.distance;
-        }
-    };
-
     EventMap _events;
-    uint32 _diagTimer = 0;
-    DiagState _lastDiagState;
 };
 
 // 67869 - Knocking
