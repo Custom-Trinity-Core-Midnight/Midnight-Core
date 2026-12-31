@@ -40,6 +40,7 @@ void AddSC_boss_adderis_and_aspix();
 void AddSC_boss_merektha();
 void AddSC_boss_galvazzt();
 void AddSC_boss_avatar_of_sethraliss();
+void AddSC_bazaar_of_watchful_eyes();
 
 // AlliedRaces
 void AddSC_AlliedRacesVulpera();
@@ -71,6 +72,7 @@ void AddZandalarScripts()
     AddSC_boss_merektha();
     AddSC_boss_galvazzt();
     AddSC_boss_avatar_of_sethraliss();
+    AddSC_bazaar_of_watchful_eyes();
 
     // AlliedRaces
     AddSC_AlliedRacesVulpera();
