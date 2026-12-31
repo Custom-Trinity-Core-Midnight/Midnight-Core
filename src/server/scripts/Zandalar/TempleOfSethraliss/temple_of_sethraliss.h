@@ -34,8 +34,22 @@ enum TempleOfSethralissDataTypes
     DATA_AVATAR_OF_SETHRALISS,
 
     // Additional data
-    DATA_AVATAR_GUID
+    DATA_AVATAR_GUID,
+    DATA_BAZAAR_EYES_ENERGIZED,
+    DATA_BAZAAR_GATE
 };
+
+enum TempleOfSethralissGameObjectIds
+{
+    GO_BAZAAR_GATE                  = 292399
+};
+
+enum TempleOfSethralissWorldStates
+{
+    WORLD_STATE_BAZAAR_EYES_ENERGIZED = 18770
+};
+
+uint8 const BazaarEyesRequired = 2;
 
 enum TempleOfSethralissCreatureIds
 {

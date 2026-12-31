@@ -28,6 +28,11 @@ static constexpr ObjectData creatureData[] =
     { BOSS_AVATAR_OF_SETHRALISS,    DATA_AVATAR_OF_SETHRALISS       },
 };
 
+static constexpr ObjectData gameObjectData[] =
+{
+    { GO_BAZAAR_GATE,               DATA_BAZAAR_GATE                },
+};
+
 static constexpr DungeonEncounterData encounters[] =
 {
     { DATA_ADDERIS_ASPIX,           {{ 2124 }} },
@@ -43,11 +48,11 @@ public:
 
     struct instance_temple_of_sethraliss_InstanceMapScript : public InstanceScript
     {
-        instance_temple_of_sethraliss_InstanceMapScript(InstanceMap* map) : InstanceScript(map), _avatarGUID(ObjectGuid::Empty)
+        instance_temple_of_sethraliss_InstanceMapScript(InstanceMap* map) : InstanceScript(map), _avatarGUID(ObjectGuid::Empty), _energizedEyes(0)
         {
             SetHeaders(DataHeader);
             SetBossNumber(EncounterCount);
-            LoadObjectData(creatureData, {});
+            LoadObjectData(creatureData, gameObjectData);
             LoadDungeonEncounterData(encounters);
         }
 
@@ -59,6 +64,14 @@ public:
                 _avatarGUID = creature->GetGUID();
         }
 
+        void OnGameObjectCreate(GameObject* go) override
+        {
+            InstanceScript::OnGameObjectCreate(go);
+
+            if (go->GetEntry() == GO_BAZAAR_GATE)
+                HandleGameObject(go->GetGUID(), _energizedEyes >= BazaarEyesRequired, go);
+        }
+
         ObjectGuid GetGuidData(uint32 type) const override
         {
             if (type == DATA_AVATAR_GUID)
@@ -67,8 +80,32 @@ public:
             return InstanceScript::GetGuidData(type);
         }
 
+        uint32 GetData(uint32 type) const override
+        {
+            if (type == DATA_BAZAAR_EYES_ENERGIZED)
+                return _energizedEyes;
+
+            return InstanceScript::GetData(type);
+        }
+
+        void SetData(uint32 type, uint32 /*value*/) override
+        {
+            if (type != DATA_BAZAAR_EYES_ENERGIZED)
+                return;
+
+            if (_energizedEyes >= BazaarEyesRequired)
+                return;
+
+            ++_energizedEyes;
+            DoUpdateWorldState(WORLD_STATE_BAZAAR_EYES_ENERGIZED, _energizedEyes);
+
+            if (_energizedEyes >= BazaarEyesRequired)
+                HandleGameObject(GetGuidData(DATA_BAZAAR_GATE), true);
+        }
+
     private:
         ObjectGuid _avatarGUID;
+        uint8 _energizedEyes;
     };
 
     InstanceScript* GetInstanceScript(InstanceMap* map) const override

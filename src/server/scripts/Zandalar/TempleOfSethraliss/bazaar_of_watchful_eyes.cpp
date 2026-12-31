@@ -92,6 +92,9 @@ struct npc_eye_of_sethraliss : public ScriptedAI
         _siphonStacks = 0;
         DoCastSelf(SPELL_ACTIVATE);
         DoCastSelf(SPELL_SPAWN);
+
+        if (InstanceScript* instance = me->GetInstanceScript())
+            instance->SetData(DATA_BAZAAR_EYES_ENERGIZED, 1);
     }
 
     void UpdateAI(uint32 diff) override
