@@ -46,7 +46,23 @@ enum TempleOfSethralissCreatureIds
     BOSS_GALVAZZT                   = 133389,
     BOSS_AVATAR_OF_SETHRALISS       = 133392,
 
-    NPC_HEART_OF_SETHRALISS         = 135641
+    NPC_HEART_OF_SETHRALISS         = 135641,
+    NPC_HEART_GUARDIAN              = 139946,
+    NPC_ENERGY_FRAGMENT             = 142929,
+    NPC_TWISTED_HEXXER              = 136250,
+    NPC_PLAGUE_DOCTOR               = 139949,
+    NPC_PLAGUE_TOAD                 = 137233,
+    NPC_PLAGUE_TOAD_2               = 146697,
+    NPC_POISONOUS_VIPER             = 135562,
+    NPC_POLARIZED_SPIRE             = 139131,
+
+    // Merektha eggs
+    NPC_EGG_1                       = 134378,
+    NPC_EGG_2                       = 134516,
+    NPC_EGG_3                       = 134517,
+    NPC_EGG_4                       = 135560,
+    NPC_EGG_5                       = 135849,
+    NPC_EGG_SOLID                   = 139300
 };
 
 template <class AI, class T>

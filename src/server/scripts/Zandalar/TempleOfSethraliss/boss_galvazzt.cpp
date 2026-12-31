@@ -27,7 +27,8 @@ enum GalvazztSpells
     SPELL_CONSUME_CHARGE    = 266512,
     SPELL_CAPACITANCE       = 266511,
     SPELL_INDUCTION         = 265974,
-    SPELL_ENERGIZING        = 280751
+    SPELL_ENERGIZING        = 280751,
+    SPELL_LIGHTNING_SPIRE   = 265977
 };
 
 enum GalvazztEvents
@@ -37,7 +38,8 @@ enum GalvazztEvents
     EVENT_CAPACITANCE,
     EVENT_CONSUME_CHARGE,
     EVENT_GALVANIZED,
-    EVENT_ENERGIZING
+    EVENT_ENERGIZING,
+    EVENT_LIGHTNING_SPIRE
 };
 
 // 133389 - Galvazzt
@@ -55,6 +57,7 @@ struct boss_galvazzt : public BossAI
         events.ScheduleEvent(EVENT_CONSUME_CHARGE, 20s);
         events.ScheduleEvent(EVENT_GALVANIZED, 25s);
         events.ScheduleEvent(EVENT_ENERGIZING, 30s);
+        events.ScheduleEvent(EVENT_LIGHTNING_SPIRE, 8s);
     }
 
     void UpdateAI(uint32 diff) override
@@ -94,6 +97,10 @@ struct boss_galvazzt : public BossAI
                 case EVENT_ENERGIZING:
                     DoCastSelf(SPELL_ENERGIZING);
                     events.ScheduleEvent(EVENT_ENERGIZING, 30s);
+                    break;
+                case EVENT_LIGHTNING_SPIRE:
+                    DoCastSelf(SPELL_LIGHTNING_SPIRE);
+                    events.ScheduleEvent(EVENT_LIGHTNING_SPIRE, 20s);
                     break;
                 default:
                     break;
