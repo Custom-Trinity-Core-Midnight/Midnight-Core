@@ -1,4 +1,4 @@
-/*
+﻿/*
  * This file is part of the TrinityCore Project. See AUTHORS file for Copyright information
  *
  * This program is free software; you can redistribute it and/or modify it
@@ -28,6 +28,9 @@ void AddSC_zone_hall_of_awakening();
 
 // Campaign: Visions of a Shadowed Sun
 void AddSC_campaign_visions_of_a_shadowed_sun();
+
+// Earthen allied race
+void AddSC_zone_earthen_hall();
 
 // The Stonevault
 void AddSC_instance_the_stonevault();
@@ -61,6 +64,9 @@ void AddKhazAlgarScripts()
 
     // Campaign: Visions of a Shadowed Sun
     AddSC_campaign_visions_of_a_shadowed_sun();
+
+    // Earthen allied race
+    AddSC_zone_earthen_hall();
 
     // The Stonevault
     AddSC_instance_the_stonevault();

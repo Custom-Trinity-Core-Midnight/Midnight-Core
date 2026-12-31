@@ -1,4 +1,4 @@
-/*
+﻿/*
  * This file is part of the TrinityCore Project. See AUTHORS file for Copyright information
  *
  * This program is free software; you can redistribute it and/or modify it
@@ -19,6 +19,10 @@
 
 void AddSC_zone_dalaran_broken_isle();
 void AddSC_zone_mardum();
+void AddSC_zone_telogrus_rift();
+void AddSC_AlliedRacesGossip();
+void AddSC_nightborne_intro_quests();
+void AddSC_suramar_khadgar_chain();
 
 // Maw of Souls
 void AddSC_boss_ymiron_the_fallen_king();
@@ -112,6 +116,10 @@ void AddBrokenIslesScripts()
 {
     AddSC_zone_dalaran_broken_isle();
     AddSC_zone_mardum();
+    AddSC_zone_telogrus_rift();
+    AddSC_AlliedRacesGossip();
+    AddSC_nightborne_intro_quests();
+    AddSC_suramar_khadgar_chain();
 
     // Maw of Souls
     AddSC_boss_ymiron_the_fallen_king();

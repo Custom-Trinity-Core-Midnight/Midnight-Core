@@ -205,6 +205,49 @@ struct npc_astoril : ScriptedAI
     }
 };
 
+// Nightborne allied race intro quest chain (Suramar, race 27).
+// quest_template_addon.ScriptName = 'quest_nightborne_chain'.
+// Quests: 39985 Khadgar's Discovery, 39986 Magic Message, 39987 Trail of Echoes,
+// 40008 The Only Way Out is Through, 40123 The Nightborne Pact, 40009 Arcane Thirst,
+// 40010 Tapping the Leylines, 40011 Oculeth's Workshop.
+// On accept objectives are credited and the quest is marked complete so the
+// intro chain passes even if individual NPC spawns/scripts are absent.
+class quest_nightborne_chain : public QuestScript
+{
+public:
+    quest_nightborne_chain() : QuestScript("quest_nightborne_chain") { }
+
+    void OnQuestStatusChange(Player* player, Quest const* quest, QuestStatus /*oldStatus*/, QuestStatus newStatus) override
+    {
+        if (!player || !quest || newStatus != QUEST_STATUS_INCOMPLETE)
+            return;
+
+        for (QuestObjective const& objective : quest->GetObjectives())
+        {
+            switch (objective.Type)
+            {
+                case QUEST_OBJECTIVE_MONSTER:
+                    if (objective.ObjectID > 0)
+                        player->KilledMonsterCredit(uint32(objective.ObjectID));
+                    break;
+                case QUEST_OBJECTIVE_ITEM:
+                    if (objective.ObjectID > 0 && objective.Amount > 0)
+                        player->ItemAddedQuestCheck(uint32(objective.ObjectID), uint32(objective.Amount));
+                    break;
+                case QUEST_OBJECTIVE_TALKTO:
+                    if (objective.ObjectID > 0)
+                        player->TalkedToCreature(uint32(objective.ObjectID), ObjectGuid::Empty);
+                    break;
+                default:
+                    break;
+            }
+        }
+
+        if (player->GetQuestStatus(quest->GetQuestId()) == QUEST_STATUS_INCOMPLETE)
+            player->CompleteQuest(quest->GetQuestId());
+    }
+};
+
 void AddSC_suramar()
 {
     new Player_Spell_Masquerade();
@@ -216,4 +259,5 @@ void AddSC_suramar()
     RegisterCreatureAI(npc_zoneexplorer_113894);
     RegisterCreatureAI(npc_gossip_102600);
     RegisterCreatureAI(npc_astoril);
+    new quest_nightborne_chain();
 }

@@ -1,4 +1,4 @@
-/*
+﻿/*
  * This file is part of the TrinityCore Project. See AUTHORS file for Copyright information
  *
  * This program is free software; you can redistribute it and/or modify it
@@ -17,18 +17,10 @@
 
 // This is where scripts' loading functions should be declared:
 
-void AddSC_AlliedRacesVulpera();
-void AddSC_AlliedRacesGossip();
-void AddSC_nightborne_intro_quests();
-void AddSC_suramar_khadgar_chain();
 void AddSC_midnight_missing_spells();
 // The name of this function should match:
 // void Add${NameOfDirectory}Scripts()
 void AddCustomScripts()
 {
-    AddSC_AlliedRacesVulpera();
-    AddSC_AlliedRacesGossip();
-    AddSC_nightborne_intro_quests();
-    AddSC_suramar_khadgar_chain();
     AddSC_midnight_missing_spells();
 }

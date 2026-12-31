@@ -1,4 +1,4 @@
-/*
+﻿/*
  * This file is part of the TrinityCore Project. See AUTHORS file for Copyright information
  *
  * This program is free software; you can redistribute it and/or modify it
@@ -51,6 +51,7 @@ void AddSC_boss_chimaerus();
 void AddSC_instance_sporefall();
 void AddSC_boss_rotmire();
 void AddSC_full_content_QuelThalas();
+void AddSC_zone_harandar_allied();
 // The name of this function should match:
 // void Add${NameOfDirectory}Scripts()
 void AddQuelThalasScripts()
@@ -88,4 +89,5 @@ void AddQuelThalasScripts()
     AddSC_instance_sporefall();
     AddSC_boss_rotmire();
     AddSC_full_content_QuelThalas();
+    AddSC_zone_harandar_allied();
 }

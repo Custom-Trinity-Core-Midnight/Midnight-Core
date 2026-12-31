@@ -1,4 +1,4 @@
-/*
+﻿/*
  * This file is part of the TrinityCore Project. See AUTHORS file for Copyright information
  *
  * This program is free software; you can redistribute it and/or modify it
@@ -18,6 +18,7 @@
  // This is where scripts' loading functions should be declared:
 
 void AddSC_zone_boralus();
+void AddSC_kultiras_allied_races();
 
 // Drustvar
 void AddSC_zone_drustvar();
@@ -43,6 +44,7 @@ void AddSC_waycrest_manor();
 void AddKulTirasScripts()
 {
     AddSC_zone_boralus();
+    AddSC_kultiras_allied_races();
 
     // Drustvar
     AddSC_zone_drustvar();

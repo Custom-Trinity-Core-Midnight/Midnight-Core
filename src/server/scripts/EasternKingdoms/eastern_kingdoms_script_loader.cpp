@@ -1,4 +1,4 @@
-/*
+﻿/*
  * This file is part of the TrinityCore Project. See AUTHORS file for Copyright information
  *
  * This program is free software; you can redistribute it and/or modify it
@@ -70,6 +70,9 @@ void AddSC_zone_gilneas_chapter_1();
 void AddSC_zone_gilneas_chapter_2();
 void AddSC_zone_gilneas_city2();
 void AddSC_zone_gilneas_city3();
+void AddSC_zone_dark_iron_hub();
+void AddSC_zone_worgen_start();
+void AddSC_zone_pandaren_intro();
 void AddSC_gnomeregan();                     //Gnomeregan
 void AddSC_instance_gnomeregan();
 void AddSC_instance_grim_batol();            //Grim Batol
@@ -285,6 +288,9 @@ void AddEasternKingdomsScripts()
     AddSC_zone_gilneas_chapter_2();
     AddSC_zone_gilneas_city2();
     AddSC_zone_gilneas_city3();
+    AddSC_zone_dark_iron_hub();
+    AddSC_zone_worgen_start();
+    AddSC_zone_pandaren_intro();
     AddSC_gnomeregan();                     //Gnomeregan
     AddSC_instance_gnomeregan();
     AddSC_instance_grim_batol();            //Grim Batol

@@ -1,4 +1,4 @@
-/*
+﻿/*
  * This file is part of the TrinityCore Project. See AUTHORS file for Copyright information
  *
  * This program is free software; you can redistribute it and/or modify it
@@ -34,6 +34,9 @@ void AddSC_instance_kings_rest();
 void AddSC_kings_rest();
 void AddSC_boss_golden_serpent();
 
+// AlliedRaces
+void AddSC_AlliedRacesVulpera();
+
 // The name of this function should match:
 // void Add${NameOfDirectory}Scripts()
 void AddZandalarScripts()
@@ -54,4 +57,7 @@ void AddZandalarScripts()
     AddSC_instance_kings_rest();
     AddSC_kings_rest();
     AddSC_boss_golden_serpent();
+
+    // AlliedRaces
+    AddSC_AlliedRacesVulpera();
 }

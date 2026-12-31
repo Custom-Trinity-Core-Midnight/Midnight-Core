@@ -1,4 +1,4 @@
-/*
+﻿/*
  * This file is part of the TrinityCore Project. See AUTHORS file for Copyright information
  *
  * This program is free software; you can redistribute it and/or modify it
@@ -16,6 +16,8 @@
  */
 
 // This is where scripts' loading functions should be declared:
+// AlliedRaces
+void AddSC_zone_orgrimmar_allied_races();
 // Blackfathom Depths
 void AddSC_blackfathom_deeps();
 void AddSC_boss_gelihast();
@@ -164,6 +166,7 @@ void AddSC_winterspring();
 // void Add${NameOfDirectory}Scripts()
 void AddKalimdorScripts()
 {
+    AddSC_zone_orgrimmar_allied_races();
     // Blackfathom Depths
     AddSC_blackfathom_deeps();
     AddSC_boss_gelihast();
