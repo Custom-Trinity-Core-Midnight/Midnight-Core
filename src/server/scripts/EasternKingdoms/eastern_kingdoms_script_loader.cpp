@@ -166,6 +166,9 @@ void AddSC_boss_archaedas();                 //Uldaman
 void AddSC_boss_ironaya();
 void AddSC_uldaman();
 void AddSC_instance_uldaman();
+void AddSC_uldaman_remaining_bosses();
+void AddSC_instance_uldaman_legacy_of_tyr();
+void AddSC_boss_sentinel_talondras();
 void AddSC_instance_the_stockade();          //The Stockade
 void AddSC_boss_hogger();
 void AddSC_boss_randolph_moloch();
@@ -389,6 +392,9 @@ void AddEasternKingdomsScripts()
     AddSC_boss_ironaya();
     AddSC_uldaman();
     AddSC_instance_uldaman();
+    AddSC_uldaman_remaining_bosses();
+    AddSC_instance_uldaman_legacy_of_tyr();
+    AddSC_boss_sentinel_talondras();
     AddSC_boss_akilzon();                   //Zul'Aman
     AddSC_boss_halazzi();
     AddSC_boss_hex_lord_malacrass();

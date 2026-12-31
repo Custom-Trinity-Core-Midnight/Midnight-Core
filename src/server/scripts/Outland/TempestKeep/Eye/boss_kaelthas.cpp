@@ -1,4 +1,4 @@
-/*
+﻿/*
  * This file is part of the TrinityCore Project. See AUTHORS file for Copyright information
  *
  * This program is free software; you can redistribute it and/or modify it
@@ -1994,6 +1994,7 @@ void AddSC_boss_kaelthas()
     RegisterSpellScript(spell_kaelthas_gravity_lapse_periodic);
     RegisterSpellScript(spell_kaelthas_flame_strike);
     RegisterSpellScript(spell_kaelthas_summon_weapons);
+    RegisterSpellScript(spell_kaelthas_remove_weapons);
     RegisterSpellScript(spell_kaelthas_gaining_power);
     RegisterSpellScript(spell_kaelthas_explodes);
     RegisterSpellScript(spell_kaelthas_pure_nether_beam);

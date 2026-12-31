@@ -1,4 +1,4 @@
-/*
+﻿/*
  * This file is part of the TrinityCore Project. See AUTHORS file for Copyright information
  *
  * This program is free software; you can redistribute it and/or modify it
@@ -1024,6 +1024,7 @@ void AddSC_boss_murojin_and_nekraxx()
     RegisterSpellScript(spell_murojin_and_nekraxx_harpoon);
     RegisterSpellScript(spell_murojin_and_nekraxx_freezing_trap_selector);
     RegisterSpellScript(spell_murojin_and_nekraxx_freezing_trap_missile);
+    RegisterSpellScript(spell_murojin_and_nekraxx_freezing_trap_stun);
     RegisterSpellScript(spell_murojin_and_nekraxx_barrage_selector);
     RegisterSpellScript(spell_murojin_and_nekraxx_barrage_periodic);
     RegisterSpellScript(spell_murojin_and_nekraxx_flanking_spear);
