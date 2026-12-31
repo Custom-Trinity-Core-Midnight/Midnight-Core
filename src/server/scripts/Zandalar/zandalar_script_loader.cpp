@@ -34,6 +34,13 @@ void AddSC_instance_kings_rest();
 void AddSC_kings_rest();
 void AddSC_boss_golden_serpent();
 
+// TempleOfSethraliss
+void AddSC_instance_temple_of_sethraliss();
+void AddSC_boss_adderis_and_aspix();
+void AddSC_boss_merektha();
+void AddSC_boss_galvazzt();
+void AddSC_boss_avatar_of_sethraliss();
+
 // AlliedRaces
 void AddSC_AlliedRacesVulpera();
 
@@ -57,6 +64,13 @@ void AddZandalarScripts()
     AddSC_instance_kings_rest();
     AddSC_kings_rest();
     AddSC_boss_golden_serpent();
+
+    // TempleOfSethraliss
+    AddSC_instance_temple_of_sethraliss();
+    AddSC_boss_adderis_and_aspix();
+    AddSC_boss_merektha();
+    AddSC_boss_galvazzt();
+    AddSC_boss_avatar_of_sethraliss();
 
     // AlliedRaces
     AddSC_AlliedRacesVulpera();
