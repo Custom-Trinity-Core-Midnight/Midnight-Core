@@ -5849,6 +5849,7 @@ public:
             case QUEST_STATUS_COMPLETE:
                 player->CombatStop();
                 player->CastSpell(player, SPELL_PING_GARRICK_TORGOK);
+                player->CastSpell(player, SPELL_UPDATE_PHASE_SHIFT);
                 break;
             case QUEST_STATUS_REWARDED:
                 player->CastSpell(player, SPELL_REUNION_DNT_ALLIANCE);
@@ -6439,6 +6440,7 @@ public:
             case QUEST_STATUS_COMPLETE:
                 player->CombatStop();
                 player->CastSpell(player, SPELL_PING_GARRICK_TORGOK);
+                player->CastSpell(player, SPELL_UPDATE_PHASE_SHIFT);
                 break;
             case QUEST_STATUS_REWARDED:
                 player->CastSpell(player, SPELL_REUNION_DNT_HORDE);
